@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse our luxury suites and penthouses at Lumina Resort. Features, amenities, pricing, and reservation request forms.">
+  <title>Resort Rooms | Lumina Resort & Bistro</title>
+  
+  <!-- FontAwesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <header class="main-header" id="mainHeader">
+    <div class="nav-container">
+      <div class="logo">
+        <a href="index.html"><h1>LUMINA<span>.</span></h1></a>
+      </div>
+      
+      <nav class="nav-menu" id="navMenu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="menu.html" class="nav-link">Bistro Menu</a>
+        <a href="rooms.html" class="nav-link active">Resort Rooms</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <div class="nav-actions">
+          <div class="theme-toggle-btn" id="themeToggle"><i class="fa-solid fa-moon"></i></div>
+          <button class="btn-nav-book" id="headerBookBtn">Book Now</button>
+        </div>
+      </nav>
+      
+      <div class="hamburger" id="hamburgerMenu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Banner -->
+  <section class="page-banner" style="background-image: url('images/room_deluxe.png');">
+    <div class="banner-content">
+      <h1>Suites & Villas</h1>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a> / <span>Resort Rooms</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rooms Catalog -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <h4>Accommodations</h4>
+        <h2>Select Your Sanctuary</h2>
+        <div class="divider"></div>
+      </div>
+      
+      <!-- Rooms Grid -->
+      <div class="rooms-grid animate-on-scroll">
+        
+        <!-- Standard Garden Villa -->
+        <div class="room-card animate-on-scroll delay-100">
+          <div class="room-img-container">
+            <img src="images/hero_resort.png" alt="Standard Garden Villa">
+            <div class="room-price-tag">$180/Night</div>
+          </div>
+          <div class="room-details">
+            <h3>Standard Garden Villa</h3>
+            <p>Our Garden Villas are nestled amidst lush tropical foliage, offering absolute privacy and peace. Enjoy standard amenities, custom hardwood finishings, and a dedicated garden terrace.</p>
+            <div class="room-amenities">
+              <span><i class="fa-solid fa-wifi"></i> WiFi</span>
+              <span><i class="fa-solid fa-snowflake"></i> AC</span>
+              <span><i class="fa-solid fa-mug-hot"></i> Coffee Maker</span>
+              <span><i class="fa-solid fa-tv"></i> TV</span>
+            </div>
+            <button class="btn-primary open-booking-modal" data-room="Standard Garden Villa" style="width: 100%;">Reserve Suite</button>
+          </div>
+        </div>
+
+        <!-- Deluxe Ocean Suite -->
+        <div class="room-card animate-on-scroll delay-200">
+          <div class="room-img-container">
+            <img src="images/room_deluxe.png" alt="Deluxe Ocean Suite">
+            <div class="room-price-tag">$290/Night</div>
+          </div>
+          <div class="room-details">
+            <h3>Deluxe Ocean Suite</h3>
+            <p>Wake up to panoramic ocean views. The Deluxe Suite combines modern glassmorphic decor with elegant furniture. Features an open-layout lounge, marble bathroom, and spacious glass balcony.</p>
+            <div class="room-amenities">
+              <span><i class="fa-solid fa-wifi"></i> High-speed WiFi</span>
+              <span><i class="fa-solid fa-bath"></i> Hot Tub</span>
+              <span><i class="fa-solid fa-wine-glass"></i> Mini Bar</span>
+              <span><i class="fa-solid fa-tv"></i> 4K Smart TV</span>
+            </div>
+            <button class="btn-primary open-booking-modal" data-room="Deluxe Ocean Suite" style="width: 100%;">Reserve Suite</button>
+          </div>
+        </div>
+
+        <!-- Imperial Penthouse -->
+        <div class="room-card animate-on-scroll delay-300">
+          <div class="room-img-container">
+            <img src="images/resort_lobby.png" alt="Imperial Penthouse">
+            <div class="room-price-tag">$450/Night</div>
+          </div>
+          <div class="room-details">
+            <h3>Imperial Penthouse</h3>
+            <p>Experience absolute coastal luxury. Occupying the top level, this suite offers a private infinity plunge pool, full kitchen facilities, separate dining area, and dedicated standard 24/7 butler service.</p>
+            <div class="room-amenities">
+              <span><i class="fa-solid fa-bell"></i> 24/7 Butler</span>
+              <span><i class="fa-solid fa-water"></i> Private Pool</span>
+              <span><i class="fa-solid fa-square-envelope"></i> Concierge</span>
+              <span><i class="fa-solid fa-bath"></i> Double Vanity</span>
+            </div>
+            <button class="btn-primary open-booking-modal" data-room="Imperial Penthouse" style="width: 100%;">Reserve Suite</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Guest Facilities Banner -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <h4>Included In All Rooms</h4>
+        <h2>Resort-Wide Guest Services</h2>
+        <div class="divider"></div>
+      </div>
+      
+      <div class="features-grid">
+        <div class="feature-card animate-on-scroll delay-100">
+          <div class="feature-icon"><i class="fa-solid fa-dumbbell"></i></div>
+          <h3>Wellness Gym</h3>
+          <p>Full 24/7 access to our premium oceanfront fitness center with certified trainers available.</p>
+        </div>
+        <div class="feature-card animate-on-scroll delay-200">
+          <div class="feature-icon"><i class="fa-solid fa-umbrella-beach"></i></div>
+          <h3>Private Beach</h3>
+          <p>Complimentary loungers, beach umbrellas, towel service, and direct access to crystal-clear coastlines.</p>
+        </div>
+        <div class="feature-card animate-on-scroll delay-300">
+          <div class="feature-icon"><i class="fa-solid fa-car"></i></div>
+          <h3>Valet Parking</h3>
+          <p>Secure, underground valet service and direct airport transfer logistics on request.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking Request Modal -->
+  <div class="modal-overlay" id="bookingModal">
+    <div class="modal-container">
+      <div class="modal-header">
+        <h2>Reservation Request</h2>
+        <div class="modal-close-btn" id="closeBookingModal"><i class="fa-solid fa-xmark"></i></div>
+      </div>
+      <div class="modal-body">
+        <form id="modalBookingForm">
+          <div class="form-group">
+            <label class="form-label" for="bookName">Full Name</label>
+            <input type="text" id="bookName" class="form-input" placeholder="John Doe" required>
+          </div>
+          <div class="form-group-row">
+            <div class="form-group">
+              <label class="form-label" for="bookEmail">Email Address</label>
+              <input type="email" id="bookEmail" class="form-input" placeholder="john@example.com" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="bookPhone">Phone Number</label>
+              <input type="tel" id="bookPhone" class="form-input" placeholder="+1 (555) 000-0000" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="bookRoom">Accommodation Choice</label>
+            <select id="bookRoom" class="form-select" required>
+              <option value="" disabled selected>Select a suite...</option>
+              <option value="Deluxe Ocean Suite">Deluxe Ocean Suite - $290/night</option>
+              <option value="Standard Garden Villa">Standard Garden Villa - $180/night</option>
+              <option value="Imperial Penthouse">Imperial Penthouse - $450/night</option>
+            </select>
+          </div>
+          <div class="form-group-row">
+            <div class="form-group">
+              <label class="form-label" for="bookArrival">Arrival Date</label>
+              <input type="date" id="bookArrival" class="form-input" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="bookDeparture">Departure Date</label>
+              <input type="date" id="bookDeparture" class="form-input" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="bookGuests">Number of Guests</label>
+            <select id="bookGuests" class="form-select" required>
+              <option value="1">1 Guest</option>
+              <option value="2" selected>2 Guests</option>
+              <option value="3">3 Guests</option>
+              <option value="4">4 Guests</option>
+              <option value="5+">5+ Guests</option>
+            </select>
+          </div>
+          <button type="submit" class="btn-form-submit" style="width: 100%;">Submit Request</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast-notification" id="toastNotification">
+    <i class="fa-solid fa-circle-check"></i>
+    <span id="toastMessage">Success Message!</span>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-brand">
+        <h2>LUMINA<span>.</span></h2>
+        <p>Providing custom curated oceanfront relaxation, wellness therapies, and gourmet dining for luxury travellers worldwide since 2011.</p>
+        <div class="social-links">
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-pinterest-p"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-links">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="menu.html">Bistro Menu</a></li>
+          <li><a href="rooms.html">Resort Rooms</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-links">
+        <h3>Services</h3>
+        <ul>
+          <li><a href="#">Spa Retreats</a></li>
+          <li><a href="#">Bistro Catering</a></li>
+          <li><a href="#">Private Penthouse Events</a></li>
+          <li><a href="#">Airport Transfers</a></li>
+          <li><a href="contact.html">Contact Support</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-contact">
+        <h3>Contact Us</h3>
+        <ul>
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            <span>108 Lumina Way, Coastal Boulevard, Maldives</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-phone"></i>
+            <span>+1 (800) 555-8899</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-envelope"></i>
+            <span>reservations@luminaresort.com</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2026 Lumina Resort & Bistro. All Rights Reserved.</p>
+      <p>Designed with luxury in mind.</p>
+    </div>
+  </footer>
+
+  <!-- Custom Script -->
+  <script src="js/script.js"></script>
+</body>
+</html>

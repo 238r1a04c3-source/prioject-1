@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Welcome to Lumina Resort & Bistro - A luxury resort and gourmet fine dining experience. Discover comfort, luxury, and exquisite flavors.">
+  <title>Lumina Resort & Bistro | Home</title>
+  
+  <!-- FontAwesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <header class="main-header" id="mainHeader">
+    <div class="nav-container">
+      <div class="logo">
+        <a href="index.html"><h1>LUMINA<span>.</span></h1></a>
+      </div>
+      
+      <nav class="nav-menu" id="navMenu">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="menu.html" class="nav-link">Bistro Menu</a>
+        <a href="rooms.html" class="nav-link">Resort Rooms</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <div class="nav-actions">
+          <div class="theme-toggle-btn" id="themeToggle"><i class="fa-solid fa-moon"></i></div>
+          <button class="btn-nav-book" id="headerBookBtn">Book Now</button>
+        </div>
+      </nav>
+      
+      <div class="hamburger" id="hamburgerMenu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Slider Section -->
+  <section class="hero-slider-section">
+    <!-- Slide 1 -->
+    <div class="slide active">
+      <div class="slide-bg" style="background-image: url('images/hero_resort.png');"></div>
+      <div class="slide-content">
+        <h2>Welcome to Paradise</h2>
+        <h1>Luxury Living Redefined</h1>
+        <p>Experience the perfect combination of seaside luxury, elegant rooms, and tranquil nature at Lumina Resort.</p>
+        <div class="btn-group">
+          <a href="rooms.html" class="btn-primary">Explore Rooms</a>
+          <button class="btn-secondary open-booking-modal">Reserve Now</button>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Slide 2 -->
+    <div class="slide">
+      <div class="slide-bg" style="background-image: url('images/resort_lobby.png');"></div>
+      <div class="slide-content">
+        <h2>Unmatched Elegance</h2>
+        <h1>Sophisticated Spaces</h1>
+        <p>Immerse yourself in our beautifully designed luxury lounges, grand lobbies, and premium wellness facilities.</p>
+        <div class="btn-group">
+          <a href="about.html" class="btn-primary">Our Story</a>
+          <button class="btn-secondary open-booking-modal">Reserve Now</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 3 -->
+    <div class="slide">
+      <div class="slide-bg" style="background-image: url('images/dish_gourmet.png');"></div>
+      <div class="slide-content">
+        <h2>A Culinary Journey</h2>
+        <h1>Gourmet Excellence</h1>
+        <p>Indulge in award-winning fine dining curated by world-class chefs at our signature Bistro.</p>
+        <div class="btn-group">
+          <a href="menu.html" class="btn-primary">View Bistro Menu</a>
+          <button class="btn-secondary open-booking-modal">Reserve Now</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slider Controls -->
+    <div class="slider-control prev-slide" id="prevSlide"><i class="fa-solid fa-chevron-left"></i></div>
+    <div class="slider-control next-slide" id="nextSlide"><i class="fa-solid fa-chevron-right"></i></div>
+  </section>
+
+  <!-- Welcome / About Teaser Section -->
+  <section class="section">
+    <div class="container">
+      <div class="welcome-grid">
+        <div class="welcome-text animate-on-scroll">
+          <div class="section-header" style="text-align: left; margin-bottom: 2rem;">
+            <h4>Lumina Resort & Bistro</h4>
+            <h2>A Sanctuary For the Soul</h2>
+            <div class="divider" style="margin: 1rem 0 0 0;"></div>
+          </div>
+          <p>Established with a vision to merge breathtaking luxury with unparalleled culinary excellence, Lumina Resort & Bistro offers guests a unique coastal escape. Surrounded by lush greenery and premium facilities, our sanctuary is designed for ultimate relaxation.</p>
+          <p>Every detail, from the fine Italian marble in our lobby to the hand-plated dessert creations in our bistro, has been meticulously crafted to create unforgettable moments.</p>
+          <a href="about.html" class="btn-primary" style="display: inline-block; margin-top: 1rem;">Discover More</a>
+        </div>
+        
+        <div class="welcome-images animate-on-scroll delay-200">
+          <div class="welcome-img-wrapper">
+            <img src="images/resort_lobby.png" alt="Lumina Resort Lobby">
+          </div>
+          <div class="welcome-badge">
+            <span>15+</span>
+            <p>Years of<br>Excellence</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Services / Feature Section -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <h4>Luxury Amenities</h4>
+        <h2>Our Premium Offerings</h2>
+        <div class="divider"></div>
+      </div>
+      
+      <div class="features-grid">
+        <!-- Feature 1 -->
+        <div class="feature-card animate-on-scroll delay-100">
+          <div class="feature-icon"><i class="fa-solid fa-hotel"></i></div>
+          <h3>Luxury Suites</h3>
+          <p>Indulge in spacious layouts, premium king beds, custom furnishings, and majestic ocean views.</p>
+        </div>
+        <!-- Feature 2 -->
+        <div class="feature-card animate-on-scroll delay-200">
+          <div class="feature-icon"><i class="fa-solid fa-utensils"></i></div>
+          <h3>Michelin Bistro</h3>
+          <p>Savor gourmet, multi-course masterpieces and premium wines selected by certified sommeliers.</p>
+        </div>
+        <!-- Feature 3 -->
+        <div class="feature-card animate-on-scroll delay-300">
+          <div class="feature-icon"><i class="fa-solid fa-spa"></i></div>
+          <h3>Infinity Spa</h3>
+          <p>Rejuvenate your body and spirit with organic therapy treatments and a pristine thermal wellness area.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rooms Catalog Teaser -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <h4>Accommodations</h4>
+        <h2>Suites & Penthouses</h2>
+        <div class="divider"></div>
+      </div>
+      
+      <div class="rooms-grid">
+        <!-- Room 1 -->
+        <div class="room-card animate-on-scroll delay-100">
+          <div class="room-img-container">
+            <img src="images/room_deluxe.png" alt="Deluxe Ocean Suite">
+            <div class="room-price-tag">$290/Night</div>
+          </div>
+          <div class="room-details">
+            <h3>Deluxe Ocean Suite</h3>
+            <p>Enjoy a panoramic view of the sea, customized king bed, marble bathroom, and private terrace balcony.</p>
+            <div class="room-amenities">
+              <span><i class="fa-solid fa-wifi"></i> WiFi</span>
+              <span><i class="fa-solid fa-bath"></i> Hot Tub</span>
+              <span><i class="fa-solid fa-tv"></i> Smart TV</span>
+            </div>
+            <button class="btn-primary open-booking-modal" data-room="Deluxe Ocean Suite">Book Room</button>
+          </div>
+        </div>
+
+        <!-- Room 2 -->
+        <div class="room-card animate-on-scroll delay-200">
+          <div class="room-img-container">
+            <img src="images/hero_resort.png" alt="Standard Villa Room">
+            <div class="room-price-tag">$180/Night</div>
+          </div>
+          <div class="room-details">
+            <h3>Standard Garden Villa</h3>
+            <p>Unwind in a serene, tropical setting surrounded by gardens. Features plush amenities and custom decor.</p>
+            <div class="room-amenities">
+              <span><i class="fa-solid fa-wifi"></i> WiFi</span>
+              <span><i class="fa-solid fa-snowflake"></i> AC</span>
+              <span><i class="fa-solid fa-mug-hot"></i> Coffee</span>
+            </div>
+            <button class="btn-primary open-booking-modal" data-room="Standard Garden Villa">Book Room</button>
+          </div>
+        </div>
+
+        <!-- Room 3 -->
+        <div class="room-card animate-on-scroll delay-300">
+          <div class="room-img-container">
+            <img src="images/resort_lobby.png" alt="Imperial Penthouse Suite">
+            <div class="room-price-tag">$450/Night</div>
+          </div>
+          <div class="room-details">
+            <h3>Imperial Penthouse</h3>
+            <p>The peak of luxury. Includes expansive lounge, private pool deck, standard butler service, and direct elevator access.</p>
+            <div class="room-amenities">
+              <span><i class="fa-solid fa-bell"></i> Butler</span>
+              <span><i class="fa-solid fa-water"></i> Private Pool</span>
+              <span><i class="fa-solid fa-wine-glass"></i> Mini Bar</span>
+            </div>
+            <button class="btn-primary open-booking-modal" data-room="Imperial Penthouse">Book Room</button>
+          </div>
+        </div>
+      </div>
+      
+      <div style="text-align: center; margin-top: 4rem;" class="animate-on-scroll">
+        <a href="rooms.html" class="btn-secondary" style="border-color: var(--primary-color); color: var(--text-dark); background: transparent;">View All Rooms</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <h4>Guest Reviews</h4>
+        <h2>What Our Guests Say</h2>
+        <div class="divider"></div>
+      </div>
+      
+      <div class="testimonial-carousel animate-on-scroll">
+        <!-- Slide 1 -->
+        <div class="testimonial-slide active">
+          <div class="testimonial-avatar">
+            <img src="images/chef_cooking.png" alt="Guest 1">
+          </div>
+          <div class="testimonial-text">
+            "Staying at Lumina was a dream. The service was impeccable, the ocean views from our Deluxe Suite were spectacular, and the Bistro served the most delicate dessert I've ever tasted."
+          </div>
+          <div class="testimonial-author">Gabriella Vance</div>
+          <div class="testimonial-role">Leisure Traveler</div>
+        </div>
+        
+        <!-- Slide 2 -->
+        <div class="testimonial-slide">
+          <div class="testimonial-avatar">
+            <img src="images/dish_gourmet.png" alt="Guest 2">
+          </div>
+          <div class="testimonial-text">
+            "As a culinary critic, I was highly impressed by the Bistro's wine pairings and seafood dish. It is a Michelin-star level dining experience in a beautiful coastal atmosphere."
+          </div>
+          <div class="testimonial-author">Arthur Sterling</div>
+          <div class="testimonial-role">Culinary Critic</div>
+        </div>
+        
+        <!-- Slide 3 -->
+        <div class="testimonial-slide">
+          <div class="testimonial-avatar">
+            <img src="images/hero_resort.png" alt="Guest 3">
+          </div>
+          <div class="testimonial-text">
+            "The Infinity Spa treatments were rejuvenating, and the butler service at the Presidential Suite went above and beyond. Highly recommended for couples seeking premium luxury."
+          </div>
+          <div class="testimonial-author">Marcus & Helena</div>
+          <div class="testimonial-role">Luxury Travellers</div>
+        </div>
+        
+        <!-- Navigation Dots -->
+        <div class="testimonial-dots" id="testimonialDots">
+          <!-- Dynamically handled by JS, but added as placeholder/backup -->
+          <span class="testimonial-dot active" data-index="0"></span>
+          <span class="testimonial-dot" data-index="1"></span>
+          <span class="testimonial-dot" data-index="2"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter CTA Section -->
+  <section class="section" style="background: linear-gradient(rgba(15,23,42,0.9), rgba(15,23,42,0.9)), url('images/hero_resort.png') center/cover fixed; color: var(--text-light);">
+    <div class="container">
+      <div style="text-align: center; max-width: 700px; margin: 0 auto;" class="animate-on-scroll">
+        <h2 style="font-size: 2.5rem; text-transform: uppercase; margin-bottom: 1rem;">Join the Lumina Club</h2>
+        <p style="color: var(--text-muted-light); margin-bottom: 2.5rem;">Subscribe to receive exclusive invitations, bistro tasting menus, spa discounts, and special suite packages.</p>
+        <form style="display: flex; gap: 1rem; width: 100%; flex-wrap: wrap;" id="newsletterForm">
+          <input type="email" placeholder="Your Email Address" style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.15); border-radius: var(--border-radius-sm); padding: 1.1rem 1.5rem; color: var(--text-light); flex-grow: 1;" required>
+          <button type="submit" class="btn-primary">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking Request Modal -->
+  <div class="modal-overlay" id="bookingModal">
+    <div class="modal-container">
+      <div class="modal-header">
+        <h2>Reservation Request</h2>
+        <div class="modal-close-btn" id="closeBookingModal"><i class="fa-solid fa-xmark"></i></div>
+      </div>
+      <div class="modal-body">
+        <form id="modalBookingForm">
+          <div class="form-group">
+            <label class="form-label" for="bookName">Full Name</label>
+            <input type="text" id="bookName" class="form-input" placeholder="John Doe" required>
+          </div>
+          <div class="form-group-row">
+            <div class="form-group">
+              <label class="form-label" for="bookEmail">Email Address</label>
+              <input type="email" id="bookEmail" class="form-input" placeholder="john@example.com" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="bookPhone">Phone Number</label>
+              <input type="tel" id="bookPhone" class="form-input" placeholder="+1 (555) 000-0000" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="bookRoom">Accommodation Choice</label>
+            <select id="bookRoom" class="form-select" required>
+              <option value="" disabled selected>Select a suite...</option>
+              <option value="Deluxe Ocean Suite">Deluxe Ocean Suite - $290/night</option>
+              <option value="Standard Garden Villa">Standard Garden Villa - $180/night</option>
+              <option value="Imperial Penthouse">Imperial Penthouse - $450/night</option>
+            </select>
+          </div>
+          <div class="form-group-row">
+            <div class="form-group">
+              <label class="form-label" for="bookArrival">Arrival Date</label>
+              <input type="date" id="bookArrival" class="form-input" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="bookDeparture">Departure Date</label>
+              <input type="date" id="bookDeparture" class="form-input" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="bookGuests">Number of Guests</label>
+            <select id="bookGuests" class="form-select" required>
+              <option value="1">1 Guest</option>
+              <option value="2" selected>2 Guests</option>
+              <option value="3">3 Guests</option>
+              <option value="4">4 Guests</option>
+              <option value="5+">5+ Guests</option>
+            </select>
+          </div>
+          <button type="submit" class="btn-form-submit" style="width: 100%;">Submit Request</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast-notification" id="toastNotification">
+    <i class="fa-solid fa-circle-check"></i>
+    <span id="toastMessage">Success Message!</span>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-brand">
+        <h2>LUMINA<span>.</span></h2>
+        <p>Providing custom curated oceanfront relaxation, wellness therapies, and gourmet dining for luxury travellers worldwide since 2011.</p>
+        <div class="social-links">
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-pinterest-p"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-links">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="menu.html">Bistro Menu</a></li>
+          <li><a href="rooms.html">Resort Rooms</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-links">
+        <h3>Services</h3>
+        <ul>
+          <li><a href="#">Spa Retreats</a></li>
+          <li><a href="#">Bistro Catering</a></li>
+          <li><a href="#">Private Penthouse Events</a></li>
+          <li><a href="#">Airport Transfers</a></li>
+          <li><a href="contact.html">Contact Support</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-contact">
+        <h3>Contact Us</h3>
+        <ul>
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            <span>108 Lumina Way, Coastal Boulevard, Maldives</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-phone"></i>
+            <span>+1 (800) 555-8899</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-envelope"></i>
+            <span>reservations@luminaresort.com</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2026 Lumina Resort & Bistro. All Rights Reserved.</p>
+      <p>Designed with luxury in mind.</p>
+    </div>
+  </footer>
+
+  <!-- Custom Script -->
+  <script src="js/script.js"></script>
+</body>
+</html>

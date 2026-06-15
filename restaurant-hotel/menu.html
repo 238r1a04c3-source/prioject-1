@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the gourmet menu at Lumina Bistro. Savor exquisite starters, premium main courses, and decadent desserts prepared by Michelin-starred culinary artists.">
+  <title>Bistro Menu | Lumina Resort & Bistro</title>
+  
+  <!-- FontAwesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <header class="main-header" id="mainHeader">
+    <div class="nav-container">
+      <div class="logo">
+        <a href="index.html"><h1>LUMINA<span>.</span></h1></a>
+      </div>
+      
+      <nav class="nav-menu" id="navMenu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="menu.html" class="nav-link active">Bistro Menu</a>
+        <a href="rooms.html" class="nav-link">Resort Rooms</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <div class="nav-actions">
+          <div class="theme-toggle-btn" id="themeToggle"><i class="fa-solid fa-moon"></i></div>
+          <button class="btn-nav-book" id="headerBookBtn">Book Now</button>
+        </div>
+      </nav>
+      
+      <div class="hamburger" id="hamburgerMenu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Banner -->
+  <section class="page-banner" style="background-image: url('images/dish_gourmet.png');">
+    <div class="banner-content">
+      <h1>Bistro Menu</h1>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a> / <span>Bistro Menu</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <h4>Culinary Masterpieces</h4>
+        <h2>A Taste of Elegance</h2>
+        <div class="divider"></div>
+      </div>
+      
+      <!-- Category Filters -->
+      <div class="menu-filter-container animate-on-scroll">
+        <button class="filter-btn active" data-filter="all">All Items</button>
+        <button class="filter-btn" data-filter="starter">Starters</button>
+        <button class="filter-btn" data-filter="main">Main Course</button>
+        <button class="filter-btn" data-filter="dessert">Desserts</button>
+      </div>
+      
+      <!-- Menu Grid -->
+      <div class="menu-grid animate-on-scroll">
+        
+        <!-- Starter 1 -->
+        <div class="menu-item-card" data-category="starter">
+          <div class="menu-item-img">
+            <img src="images/resort_lobby.png" alt="Truffle Wild Mushroom Soup">
+          </div>
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h3>Truffle Wild Mushroom Soup</h3>
+              <span class="menu-item-price">$18</span>
+            </div>
+            <p class="menu-item-description">Creamy pureed seasonal wild forest mushrooms drizzled with white truffle oil, served with roasted garlic baguette crostini.</p>
+          </div>
+        </div>
+        
+        <!-- Starter 2 -->
+        <div class="menu-item-card" data-category="starter">
+          <div class="menu-item-img">
+            <img src="images/dish_gourmet.png" alt="Seared Atlantic Scallops">
+          </div>
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h3>Seared Atlantic Scallops</h3>
+              <span class="menu-item-price">$26</span>
+            </div>
+            <p class="menu-item-description">Jumbo sea scallops seared with microgreens, served over a light cauliflower puree and drizzled with citrus-herb reduction.</p>
+          </div>
+        </div>
+        
+        <!-- Main 1 -->
+        <div class="menu-item-card" data-category="main">
+          <div class="menu-item-img">
+            <img src="images/dish_gourmet.png" alt="Herb Crusted Sea Bass">
+          </div>
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h3>Herb-Crusted Sea Bass</h3>
+              <span class="menu-item-price">$38</span>
+            </div>
+            <p class="menu-item-description">Freshly caught wild sea bass baked in a parmesan herb crust, served with baby asparagus spears and saffron-infused risotto.</p>
+          </div>
+        </div>
+        
+        <!-- Main 2 -->
+        <div class="menu-item-card" data-category="main">
+          <div class="menu-item-img">
+            <img src="images/chef_cooking.png" alt="Prime Angus Ribeye">
+          </div>
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h3>Prime Angus Ribeye</h3>
+              <span class="menu-item-price">$48</span>
+            </div>
+            <p class="menu-item-description">12oz dry-aged prime Angus steak grilled to perfection, accompanied by rosemary fingerling potatoes and a red wine peppercorn reduction.</p>
+          </div>
+        </div>
+        
+        <!-- Dessert 1 -->
+        <div class="menu-item-card" data-category="dessert">
+          <div class="menu-item-img">
+            <img src="images/chef_cooking.png" alt="Gold Leaf Panna Cotta">
+          </div>
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h3>Gold Leaf Panna Cotta</h3>
+              <span class="menu-item-price">$16</span>
+            </div>
+            <p class="menu-item-description">Delicate vanilla bean panna cotta infused with premium lavender, topped with sweet berry coulis and thin edible 24k gold leaf.</p>
+          </div>
+        </div>
+        
+        <!-- Dessert 2 -->
+        <div class="menu-item-card" data-category="dessert">
+          <div class="menu-item-img">
+            <img src="images/room_deluxe.png" alt="Molten Lava Fondant">
+          </div>
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h3>Chocolate Lava Fondant</h3>
+              <span class="menu-item-price">$18</span>
+            </div>
+            <p class="menu-item-description">Warm, rich Belgian dark chocolate cake with a molten center, paired with a scoop of organic Madagascar vanilla bean gelato.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Reservation Section -->
+  <section class="section section-alt" style="text-align: center;">
+    <div class="container animate-on-scroll">
+      <h2 style="font-size: 2.2rem; text-transform: uppercase; margin-bottom: 1rem;">Experience It Yourself</h2>
+      <p style="max-width: 600px; margin: 0 auto 2.5rem; color: var(--text-muted-dark);" class="dark-theme-text-muted">Table reservations are highly recommended. Secure your dining times and dietary requirements beforehand.</p>
+      <button class="btn-primary open-booking-modal">Book A Table / Suite</button>
+    </div>
+  </section>
+
+  <!-- Booking Request Modal -->
+  <div class="modal-overlay" id="bookingModal">
+    <div class="modal-container">
+      <div class="modal-header">
+        <h2>Reservation Request</h2>
+        <div class="modal-close-btn" id="closeBookingModal"><i class="fa-solid fa-xmark"></i></div>
+      </div>
+      <div class="modal-body">
+        <form id="modalBookingForm">
+          <div class="form-group">
+            <label class="form-label" for="bookName">Full Name</label>
+            <input type="text" id="bookName" class="form-input" placeholder="John Doe" required>
+          </div>
+          <div class="form-group-row">
+            <div class="form-group">
+              <label class="form-label" for="bookEmail">Email Address</label>
+              <input type="email" id="bookEmail" class="form-input" placeholder="john@example.com" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="bookPhone">Phone Number</label>
+              <input type="tel" id="bookPhone" class="form-input" placeholder="+1 (555) 000-0000" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="bookRoom">Accommodation Choice</label>
+            <select id="bookRoom" class="form-select" required>
+              <option value="" disabled selected>Select a suite...</option>
+              <option value="Deluxe Ocean Suite">Deluxe Ocean Suite - $290/night</option>
+              <option value="Standard Garden Villa">Standard Garden Villa - $180/night</option>
+              <option value="Imperial Penthouse">Imperial Penthouse - $450/night</option>
+            </select>
+          </div>
+          <div class="form-group-row">
+            <div class="form-group">
+              <label class="form-label" for="bookArrival">Arrival Date</label>
+              <input type="date" id="bookArrival" class="form-input" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="bookDeparture">Departure Date</label>
+              <input type="date" id="bookDeparture" class="form-input" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="bookGuests">Number of Guests</label>
+            <select id="bookGuests" class="form-select" required>
+              <option value="1">1 Guest</option>
+              <option value="2" selected>2 Guests</option>
+              <option value="3">3 Guests</option>
+              <option value="4">4 Guests</option>
+              <option value="5+">5+ Guests</option>
+            </select>
+          </div>
+          <button type="submit" class="btn-form-submit" style="width: 100%;">Submit Request</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast-notification" id="toastNotification">
+    <i class="fa-solid fa-circle-check"></i>
+    <span id="toastMessage">Success Message!</span>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-brand">
+        <h2>LUMINA<span>.</span></h2>
+        <p>Providing custom curated oceanfront relaxation, wellness therapies, and gourmet dining for luxury travellers worldwide since 2011.</p>
+        <div class="social-links">
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-pinterest-p"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-links">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="menu.html">Bistro Menu</a></li>
+          <li><a href="rooms.html">Resort Rooms</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-links">
+        <h3>Services</h3>
+        <ul>
+          <li><a href="#">Spa Retreats</a></li>
+          <li><a href="#">Bistro Catering</a></li>
+          <li><a href="#">Private Penthouse Events</a></li>
+          <li><a href="#">Airport Transfers</a></li>
+          <li><a href="contact.html">Contact Support</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-contact">
+        <h3>Contact Us</h3>
+        <ul>
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            <span>108 Lumina Way, Coastal Boulevard, Maldives</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-phone"></i>
+            <span>+1 (800) 555-8899</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-envelope"></i>
+            <span>reservations@luminaresort.com</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2026 Lumina Resort & Bistro. All Rights Reserved.</p>
+      <p>Designed with luxury in mind.</p>
+    </div>
+  </footer>
+
+  <!-- Custom Script -->
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Get in touch with Lumina Resort & Bistro. Address details, reservations hotline, custom booking queries, and location directions.">
+  <title>Contact Us | Lumina Resort & Bistro</title>
+  
+  <!-- FontAwesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <header class="main-header" id="mainHeader">
+    <div class="nav-container">
+      <div class="logo">
+        <a href="index.html"><h1>LUMINA<span>.</span></h1></a>
+      </div>
+      
+      <nav class="nav-menu" id="navMenu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="menu.html" class="nav-link">Bistro Menu</a>
+        <a href="rooms.html" class="nav-link">Resort Rooms</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+        <div class="nav-actions">
+          <div class="theme-toggle-btn" id="themeToggle"><i class="fa-solid fa-moon"></i></div>
+          <button class="btn-nav-book" id="headerBookBtn">Book Now</button>
+        </div>
+      </nav>
+      
+      <div class="hamburger" id="hamburgerMenu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Banner -->
+  <section class="page-banner" style="background-image: url('images/chef_cooking.png');">
+    <div class="banner-content">
+      <h1>Contact Us</h1>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a> / <span>Contact Us</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid">
+        <!-- Form Container -->
+        <div class="contact-form-container animate-on-scroll">
+          <h2>Send Us A Message</h2>
+          <form id="contactForm">
+            <div class="form-group-row">
+              <div class="form-group">
+                <label class="form-label" for="contactName">Full Name</label>
+                <input type="text" id="contactName" class="form-input" placeholder="John Doe" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="contactEmail">Email Address</label>
+                <input type="email" id="contactEmail" class="form-input" placeholder="john@example.com" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="contactSubject">Subject</label>
+              <input type="text" id="contactSubject" class="form-input" placeholder="Booking inquiry, catering event..." required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="contactMessage">Message Details</label>
+              <textarea id="contactMessage" class="form-textarea" placeholder="How can we assist you today?" required></textarea>
+            </div>
+            <button type="submit" class="btn-form-submit">Send Message</button>
+          </form>
+        </div>
+        
+        <!-- Info Cards -->
+        <div class="contact-info-container animate-on-scroll delay-200">
+          <h2>Get In Touch</h2>
+          <div class="contact-info-cards">
+            <!-- Location -->
+            <div class="contact-info-card">
+              <div class="contact-info-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div class="contact-info-detail">
+                <h3>Our Address</h3>
+                <p>108 Lumina Way, Coastal Boulevard, Maldives</p>
+              </div>
+            </div>
+            
+            <!-- Phone -->
+            <div class="contact-info-card">
+              <div class="contact-info-icon"><i class="fa-solid fa-phone-volume"></i></div>
+              <div class="contact-info-detail">
+                <h3>Reservations hotline</h3>
+                <p>+1 (800) 555-8899<br>+1 (800) 555-8890</p>
+              </div>
+            </div>
+            
+            <!-- Email -->
+            <div class="contact-info-card">
+              <div class="contact-info-icon"><i class="fa-solid fa-envelope-open-text"></i></div>
+              <div class="contact-info-detail">
+                <h3>Email Address</h3>
+                <p>reservations@luminaresort.com<br>info@luminaresort.com</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Embedded Google Maps -->
+  <section class="map-section">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3979.8893113941434!2d73.50930777598858!3d-4.042733945417387!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x24b59ec4e3d368e7%3A0x2a988d8b9487c6be!2sMaldives!5e0!3m2!1sen!2sus!4v1718465000000!5m2!1sen!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </section>
+
+  <!-- Booking Request Modal -->
+  <div class="modal-overlay" id="bookingModal">
+    <div class="modal-container">
+      <div class="modal-header">
+        <h2>Reservation Request</h2>
+        <div class="modal-close-btn" id="closeBookingModal"><i class="fa-solid fa-xmark"></i></div>
+      </div>
+      <div class="modal-body">
+        <form id="modalBookingForm">
+          <div class="form-group">
+            <label class="form-label" for="bookName">Full Name</label>
+            <input type="text" id="bookName" class="form-input" placeholder="John Doe" required>
+          </div>
+          <div class="form-group-row">
+            <div class="form-group">
+              <label class="form-label" for="bookEmail">Email Address</label>
+              <input type="email" id="bookEmail" class="form-input" placeholder="john@example.com" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="bookPhone">Phone Number</label>
+              <input type="tel" id="bookPhone" class="form-input" placeholder="+1 (555) 000-0000" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="bookRoom">Accommodation Choice</label>
+            <select id="bookRoom" class="form-select" required>
+              <option value="" disabled selected>Select a suite...</option>
+              <option value="Deluxe Ocean Suite">Deluxe Ocean Suite - $290/night</option>
+              <option value="Standard Garden Villa">Standard Garden Villa - $180/night</option>
+              <option value="Imperial Penthouse">Imperial Penthouse - $450/night</option>
+            </select>
+          </div>
+          <div class="form-group-row">
+            <div class="form-group">
+              <label class="form-label" for="bookArrival">Arrival Date</label>
+              <input type="date" id="bookArrival" class="form-input" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="bookDeparture">Departure Date</label>
+              <input type="date" id="bookDeparture" class="form-input" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="bookGuests">Number of Guests</label>
+            <select id="bookGuests" class="form-select" required>
+              <option value="1">1 Guest</option>
+              <option value="2" selected>2 Guests</option>
+              <option value="3">3 Guests</option>
+              <option value="4">4 Guests</option>
+              <option value="5+">5+ Guests</option>
+            </select>
+          </div>
+          <button type="submit" class="btn-form-submit" style="width: 100%;">Submit Request</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast-notification" id="toastNotification">
+    <i class="fa-solid fa-circle-check"></i>
+    <span id="toastMessage">Success Message!</span>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-brand">
+        <h2>LUMINA<span>.</span></h2>
+        <p>Providing custom curated oceanfront relaxation, wellness therapies, and gourmet dining for luxury travellers worldwide since 2011.</p>
+        <div class="social-links">
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-pinterest-p"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-links">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="menu.html">Bistro Menu</a></li>
+          <li><a href="rooms.html">Resort Rooms</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-links">
+        <h3>Services</h3>
+        <ul>
+          <li><a href="#">Spa Retreats</a></li>
+          <li><a href="#">Bistro Catering</a></li>
+          <li><a href="#">Private Penthouse Events</a></li>
+          <li><a href="#">Airport Transfers</a></li>
+          <li><a href="contact.html">Contact Support</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-contact">
+        <h3>Contact Us</h3>
+        <ul>
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            <span>108 Lumina Way, Coastal Boulevard, Maldives</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-phone"></i>
+            <span>+1 (800) 555-8899</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-envelope"></i>
+            <span>reservations@luminaresort.com</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2026 Lumina Resort & Bistro. All Rights Reserved.</p>
+      <p>Designed with luxury in mind.</p>
+    </div>
+  </footer>
+
+  <!-- Custom Script -->
+  <script src="js/script.js"></script>
+</body>
+</html>
